@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18T09:00:00.000Z",
+  "members": [
+    {
+      "id": "m-rahma",
+      "name": "رحمة",
+      "color": "#ff8a1f",
+      "active": true,
+      "sample": true
+    },
+    {
+      "id": "m-basant",
+      "name": "بسنت",
+      "color": "#ffd27a",
+      "active": true,
+      "sample": true
+    },
+    {
+      "id": "m-yasmin",
+      "name": "ياسمين",
+      "color": "#f7b928",
+      "active": true,
+      "sample": true
+    },
+    {
+      "id": "m-jana",
+      "name": "جني",
+      "color": "#fff3e0",
+      "active": true,
+      "sample": true
+    }
+  ],
+  "entries": [
+    {
+      "id": "e-rahma-1",
+      "memberId": "m-rahma",
+      "points": 7,
+      "date": "2026-09-20",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-rahma-2",
+      "memberId": "m-rahma",
+      "points": 11,
+      "date": "2026-10-18",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-rahma-3",
+      "memberId": "m-rahma",
+      "points": 18,
+      "date": "2026-11-20",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-rahma-4",
+      "memberId": "m-rahma",
+      "points": 15,
+      "date": "2026-11-27",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-rahma-5",
+      "memberId": "m-rahma",
+      "points": 22,
+      "date": "2026-12-04",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-rahma-6",
+      "memberId": "m-rahma",
+      "points": 20,
+      "date": "2026-12-11",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-rahma-7",
+      "memberId": "m-rahma",
+      "points": 17,
+      "date": "2026-12-17",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-basant-1",
+      "memberId": "m-basant",
+      "points": 5,
+      "date": "2026-09-20",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-basant-2",
+      "memberId": "m-basant",
+      "points": 9,
+      "date": "2026-10-18",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-basant-3",
+      "memberId": "m-basant",
+      "points": 12,
+      "date": "2026-11-20",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-basant-4",
+      "memberId": "m-basant",
+      "points": 16,
+      "date": "2026-11-27",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-basant-5",
+      "memberId": "m-basant",
+      "points": 14,
+      "date": "2026-12-04",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-basant-6",
+      "memberId": "m-basant",
+      "points": 18,
+      "date": "2026-12-11",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-basant-7",
+      "memberId": "m-basant",
+      "points": 20,
+      "date": "2026-12-17",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-yasmin-1",
+      "memberId": "m-yasmin",
+      "points": 4,
+      "date": "2026-09-20",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-yasmin-2",
+      "memberId": "m-yasmin",
+      "points": 7,
+      "date": "2026-10-18",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-yasmin-3",
+      "memberId": "m-yasmin",
+      "points": 10,
+      "date": "2026-11-20",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-yasmin-4",
+      "memberId": "m-yasmin",
+      "points": 9,
+      "date": "2026-11-27",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-yasmin-5",
+      "memberId": "m-yasmin",
+      "points": 14,
+      "date": "2026-12-04",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-yasmin-6",
+      "memberId": "m-yasmin",
+      "points": 12,
+      "date": "2026-12-11",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-yasmin-7",
+      "memberId": "m-yasmin",
+      "points": 16,
+      "date": "2026-12-17",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-jana-1",
+      "memberId": "m-jana",
+      "points": 3,
+      "date": "2026-09-20",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-jana-2",
+      "memberId": "m-jana",
+      "points": 5,
+      "date": "2026-10-18",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-jana-3",
+      "memberId": "m-jana",
+      "points": 6,
+      "date": "2026-11-20",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-jana-4",
+      "memberId": "m-jana",
+      "points": 11,
+      "date": "2026-11-27",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-jana-5",
+      "memberId": "m-jana",
+      "points": 8,
+      "date": "2026-12-04",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-jana-6",
+      "memberId": "m-jana",
+      "points": 13,
+      "date": "2026-12-11",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    },
+    {
+      "id": "e-jana-7",
+      "memberId": "m-jana",
+      "points": 15,
+      "date": "2026-12-17",
+      "note": "بيانات تجريبية",
+      "sample": true,
+      "createdAt": "2026-12-18T09:00:00.000Z"
+    }
+  ]
+}
