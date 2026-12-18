@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "passwordHash": "$2a$10$ccC5Z3gb74kOryl0uFOx2uTbARYGD44QyKtI7nmOzvwGt1GyO19pG",
+  "updatedAt": "2026-12-18T09:00:00.000Z",
+  "note": "كلمة السر متخزنة bcrypt hash. غيّرها من صفحة الإدارة أو من tools/password.html"
+}
