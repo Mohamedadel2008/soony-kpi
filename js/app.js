@@ -229,9 +229,9 @@
     badge.textContent = isAdmin ? 'مدير' : 'زائر · قراءة فقط';
     badge.classList.toggle('admin', isAdmin);
 
-    $('loginBtn').hidden = isAdmin;
+    $('loginBtn').hidden = isAdmin || !ADMIN_ON;
     $('logoutBtn').hidden = !isAdmin;
-    $('tabAdmin').hidden = !isAdmin;
+    $('tabAdmin').hidden = !isAdmin || !ADMIN_ON;
 
     const data = state.data || { members: [], entries: [] };
     const hasSample =
@@ -682,10 +682,11 @@
   /* -------------------------------- views ------------------------------ */
 
   const VIEWS = ['dashboard', 'kpi', 'monthly', 'admin'];
+  const ADMIN_ON = !(window.SITE_CONFIG && window.SITE_CONFIG.adminEnabled === false);
 
   function showView(name) {
     if (!VIEWS.includes(name)) name = 'dashboard';
-    if (name === 'admin' && !state.admin) name = 'dashboard';
+    if (name === 'admin' && (!state.admin || !ADMIN_ON)) name = 'dashboard';
     state.view = name;
 
     const locked = !state.data;
@@ -751,7 +752,8 @@
       tab.addEventListener('click', () => showView(tab.dataset.view));
     });
 
-    $('loginBtn').addEventListener('click', openLogin);
+    $('loginBtn').hidden = !ADMIN_ON;
+    if (ADMIN_ON) $('loginBtn').addEventListener('click', openLogin);
     $('lockedRetryBtn').addEventListener('click', () => boot());
     $('errorRetryBtn').addEventListener('click', () => boot());
     $('refreshBtn').addEventListener('click', async () => {
