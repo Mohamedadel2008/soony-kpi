@@ -30,6 +30,9 @@
     owner: owner,
     repo: repo,
 
+    // الإدارة مقفولة مؤقتًا: مفيش تسجيل دخول ولا توكن على الموقع الحي
+    adminEnabled: false,
+
     branch: 'main',
     dataPath: 'data/kpi.json',
     configPath: 'data/config.json',
